@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cariclient",
+  "version": "0.1.0",
+  "name": "CariClient",
+  "description": "CariClient Fabric client",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.cari.client.CariClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
